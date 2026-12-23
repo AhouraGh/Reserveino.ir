@@ -8,6 +8,9 @@ Features by release, newest first.
 - Assistant knowledge: upload documents as sources
 - Sales CRM: follow up sales leads
 
+## 2026.12.23
+- User code: a personal referral code for every account
+
 ## 2026.12.21
 - Demo request: a separate request page on the website
 
